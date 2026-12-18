@@ -1,0 +1,134 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000 1.000000">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:Cluster=""
+   crs:UUID="44FF35A2B5CD48D194570CE2F50A0D4F"
+   crs:SupportsAmount="True"
+   crs:SupportsAmount2="True"
+   crs:SupportsColor="True"
+   crs:SupportsMonochrome="False"
+   crs:SupportsHighDynamicRange="True"
+   crs:SupportsNormalDynamicRange="True"
+   crs:SupportsSceneReferred="True"
+   crs:SupportsOutputReferred="True"
+   crs:RequiresRGBTables="False"
+   crs:CameraModelRestriction=""
+   crs:Copyright="Justice Sports Media"
+   crs:ContactInfo=""
+   crs:Exposure2012="+0.05"
+   crs:GrainAmount="12"
+   crs:GrainSize="25"
+   crs:GrainFrequency="50"
+   crs:Version="16.0"
+   crs:ProcessVersion="11.0"
+   crs:Contrast2012="+6"
+   crs:Highlights2012="-25"
+   crs:Shadows2012="+22"
+   crs:Whites2012="-5"
+   crs:Blacks2012="+8"
+   crs:Texture="+4"
+   crs:Clarity2012="0"
+   crs:Dehaze="0"
+   crs:Vibrance="+6"
+   crs:Saturation="-6"
+   crs:HueAdjustmentRed="0"
+   crs:HueAdjustmentOrange="0"
+   crs:HueAdjustmentYellow="-6"
+   crs:HueAdjustmentGreen="-14"
+   crs:HueAdjustmentAqua="+10"
+   crs:HueAdjustmentBlue="0"
+   crs:HueAdjustmentPurple="0"
+   crs:HueAdjustmentMagenta="0"
+   crs:SaturationAdjustmentRed="+4"
+   crs:SaturationAdjustmentOrange="+8"
+   crs:SaturationAdjustmentYellow="+8"
+   crs:SaturationAdjustmentGreen="-6"
+   crs:SaturationAdjustmentAqua="+6"
+   crs:SaturationAdjustmentBlue="-8"
+   crs:SaturationAdjustmentPurple="-10"
+   crs:SaturationAdjustmentMagenta="0"
+   crs:LuminanceAdjustmentRed="0"
+   crs:LuminanceAdjustmentOrange="+6"
+   crs:LuminanceAdjustmentYellow="+4"
+   crs:LuminanceAdjustmentGreen="-6"
+   crs:LuminanceAdjustmentAqua="-6"
+   crs:LuminanceAdjustmentBlue="-8"
+   crs:LuminanceAdjustmentPurple="0"
+   crs:LuminanceAdjustmentMagenta="0"
+   crs:SplitToningShadowHue="195"
+   crs:SplitToningShadowSaturation="12"
+   crs:SplitToningHighlightHue="42"
+   crs:SplitToningHighlightSaturation="14"
+   crs:SplitToningBalance="+10"
+   crs:ColorGradeMidtoneHue="30"
+   crs:ColorGradeMidtoneSat="5"
+   crs:ColorGradeShadowLum="0"
+   crs:ColorGradeMidtoneLum="0"
+   crs:ColorGradeHighlightLum="0"
+   crs:ColorGradeGlobalHue="0"
+   crs:ColorGradeGlobalSat="0"
+   crs:ColorGradeGlobalLum="0"
+   crs:ColorGradeBlending="50"
+   crs:Sharpness="40"
+   crs:SharpenRadius="+1.0"
+   crs:SharpenDetail="25"
+   crs:SharpenEdgeMasking="30"
+   crs:ToneCurveName2012="Custom"
+   crs:HasSettings="True">
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">JSM Golden Matte</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+   <crs:ShortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"/>
+    </rdf:Alt>
+   </crs:ShortName>
+   <crs:SortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"/>
+    </rdf:Alt>
+   </crs:SortName>
+   <crs:Group>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Justice Sports Media</rdf:li>
+    </rdf:Alt>
+   </crs:Group>
+   <crs:Description>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Warm, soft, matte film-style look: golden highlights, teal-leaning shadows, lifted blacks, creamy skin, olive-gold turf, light grain. White balance is left As Shot.</rdf:li>
+    </rdf:Alt>
+   </crs:Description>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 14</rdf:li>
+     <rdf:li>64, 62</rdf:li>
+     <rdf:li>128, 130</rdf:li>
+     <rdf:li>192, 196</rdf:li>
+     <rdf:li>255, 247</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+   <crs:ToneCurvePV2012Red>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Red>
+   <crs:ToneCurvePV2012Green>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Green>
+   <crs:ToneCurvePV2012Blue>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Blue>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

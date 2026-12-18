@@ -1,0 +1,81 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+   xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:Cluster=""
+   crs:UUID="CA7363C4-F3FB-4ABF-BA6F-B4C0415A5D43"
+   crs:SupportsAmount="False"
+   crs:SupportsColor="True"
+   crs:SupportsMonochrome="False"
+   crs:SupportsHighDynamicRange="True"
+   crs:SupportsNormalDynamicRange="True"
+   crs:SupportsSceneReferred="True"
+   crs:SupportsOutputReferred="True"
+   crs:CameraModelRestriction=""
+   crs:Copyright=""
+   crs:ContactInfo=""
+   crs:Version="15.0"
+   crs:ProcessVersion="11.0"
+   crs:Contrast2012="+14"
+   crs:Highlights2012="-28"
+   crs:Shadows2012="+18"
+   crs:Whites2012="+10"
+   crs:Blacks2012="-14"
+   crs:Texture="+10"
+   crs:Clarity2012="+8"
+   crs:Dehaze="+4"
+   crs:Vibrance="+8"
+   crs:Saturation="-6"
+   crs:ParametricShadows="-6"
+   crs:ParametricDarks="-4"
+   crs:ParametricLights="+4"
+   crs:ParametricHighlights="-6"
+   crs:HueAdjustmentOrange="-3"
+   crs:HueAdjustmentYellow="-10"
+   crs:HueAdjustmentGreen="-8"
+   crs:HueAdjustmentAqua="+5"
+   crs:HueAdjustmentBlue="0"
+   crs:SaturationAdjustmentOrange="-4"
+   crs:SaturationAdjustmentYellow="-6"
+   crs:SaturationAdjustmentGreen="+10"
+   crs:SaturationAdjustmentAqua="-4"
+   crs:SaturationAdjustmentBlue="-18"
+   crs:LuminanceAdjustmentOrange="+2"
+   crs:LuminanceAdjustmentYellow="-4"
+   crs:LuminanceAdjustmentGreen="-8"
+   crs:LuminanceAdjustmentBlue="-12"
+   crs:SplitToningShadowHue="190"
+   crs:SplitToningShadowSaturation="14"
+   crs:SplitToningHighlightHue="55"
+   crs:SplitToningHighlightSaturation="8"
+   crs:SplitToningBalance="-10"
+   crs:ColorGradeMidtoneHue="75"
+   crs:ColorGradeMidtoneSat="5"
+   crs:ColorGradeGlobalHue="0"
+   crs:ColorGradeGlobalSat="0"
+   crs:ColorGradeBlending="50"
+   crs:Sharpness="40"
+   crs:SharpenRadius="+1.0"
+   crs:SharpenDetail="25"
+   crs:SharpenEdgeMasking="0"
+   crs:LuminanceSmoothing="0"
+   crs:ColorNoiseReduction="25"
+   crs:ToneCurveName2012="Custom">
+   <crs:Name><rdf:Alt><rdf:li xml:lang="x-default">JSM Matchday Green</rdf:li></rdf:Alt></crs:Name>
+   <crs:ShortName><rdf:Alt><rdf:li xml:lang="x-default"/></rdf:Alt></crs:ShortName>
+   <crs:SortName><rdf:Alt><rdf:li xml:lang="x-default"/></rdf:Alt></crs:SortName>
+   <crs:Group><rdf:Alt><rdf:li xml:lang="x-default">Justice Sports Media</rdf:li></rdf:Alt></crs:Group>
+   <crs:Description><rdf:Alt><rdf:li xml:lang="x-default">Crisp daytime soccer look: cool teal shadows, bright clean highlights, rich natural turf green, muted blues.</rdf:li></rdf:Alt></crs:Description>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 8</rdf:li>
+     <rdf:li>64, 58</rdf:li>
+     <rdf:li>128, 132</rdf:li>
+     <rdf:li>192, 198</rdf:li>
+     <rdf:li>255, 250</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>
